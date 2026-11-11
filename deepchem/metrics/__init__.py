@@ -39,3 +39,7 @@ from deepchem.metrics.score_function import rms_score
 from deepchem.metrics.score_function import mae_score
 from deepchem.metrics.score_function import bedroc_score
 from deepchem.metrics.score_function import concordance_index
+
+# Full ROC/Precision-Recall curves for binary multitask classification (#2037)
+from deepchem.metrics.multitask_curves import multitask_roc_curve
+from deepchem.metrics.multitask_curves import multitask_precision_recall_curve

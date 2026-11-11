@@ -96,3 +96,13 @@ functions which interoperates with DeepChem :code:`dc.models.Model`.
 
 .. autoclass:: deepchem.metrics.Metric
   :members:
+
+Multitask Curve Utilities
+-------------------------
+These functions return full ROC and Precision-Recall curves per binary
+classification task without reducing them to scalar averages.  A zero
+entry in ``w`` excludes that sample for the corresponding task.
+
+.. autofunction:: deepchem.metrics.multitask_roc_curve
+
+.. autofunction:: deepchem.metrics.multitask_precision_recall_curve
